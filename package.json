@@ -1,0 +1,16 @@
+{
+  "name": "coding-test-app-for-rook-ai-v2",
+  "version": "1.0.0",
+  "main": "domController.js",
+  "scripts": {
+    "test": "jest --verbose --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}
